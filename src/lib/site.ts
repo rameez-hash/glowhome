@@ -1,3 +1,6 @@
+/** Override with NEXT_PUBLIC_GTM_ID in .env.local; empty disables GTM in dev if needed. */
+export const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-532SHQW4";
+
 export const siteConfig = {
   name: "Glow Home",
   legalName: "Glow Home",

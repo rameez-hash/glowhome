@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Lora, Montserrat } from "next/font/google";
+import { GoogleTagManager } from "@/components/analytics/GoogleTagManager";
 import { SmoothScroll } from "@/components/animations/SmoothScroll";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { Header } from "@/components/layout/Header";
@@ -90,6 +91,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       className={`${lora.variable} ${montserrat.variable} h-full`}
     >
       <body className="min-h-full flex flex-col bg-bg text-ink antialiased">
+        <GoogleTagManager />
         <SmoothScroll />
         <JsonLd data={[organizationJsonLd(), websiteJsonLd()]} />
         <div className="noise" aria-hidden />
