@@ -1,5 +1,15 @@
-/** Override with NEXT_PUBLIC_GTM_ID in .env.local; empty disables GTM in dev if needed. */
-export const gtmId = process.env.NEXT_PUBLIC_GTM_ID?.trim() || "GTM-532SHQW4";
+/** Comma-separated NEXT_PUBLIC_GTM_IDS in .env.local overrides defaults. */
+const defaultGtmIds = ["GTM-532SHQW4", "GTM-MZ233NVX"] as const;
+
+export const gtmIds: readonly string[] = (() => {
+  const fromEnv = process.env.NEXT_PUBLIC_GTM_IDS?.split(",")
+    .map((id) => id.trim())
+    .filter(Boolean);
+  if (fromEnv?.length) return fromEnv;
+  const single = process.env.NEXT_PUBLIC_GTM_ID?.trim();
+  if (single) return [single, ...defaultGtmIds.filter((id) => id !== single)];
+  return [...defaultGtmIds];
+})();
 
 export const siteConfig = {
   name: "Glow Home",
