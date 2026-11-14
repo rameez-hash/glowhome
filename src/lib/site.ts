@@ -1,5 +1,9 @@
-/** Comma-separated NEXT_PUBLIC_GTM_IDS in .env.local overrides default. One container per page. */
-const defaultGtmIds = ["GTM-T7HF5RG"] as const;
+/** Google Analytics 4 Measurement ID (Reports → Data streams). */
+export const gaMeasurementId =
+  process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID?.trim() || "G-L6M610GHMT";
+
+/** Optional GTM (comma-separated). Do not add a GA4 tag in GTM if this site loads gaMeasurementId. */
+const defaultGtmIds = ["GTM-MZ233NVX"] as const;
 
 export const gtmIds: readonly string[] = (() => {
   const fromEnv = process.env.NEXT_PUBLIC_GTM_IDS?.split(",")
