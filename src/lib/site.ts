@@ -1,5 +1,5 @@
-/** Comma-separated NEXT_PUBLIC_GTM_IDS in .env.local overrides defaults. */
-const defaultGtmIds = ["GTM-532SHQW4", "GTM-MZ233NVX"] as const;
+/** Comma-separated NEXT_PUBLIC_GTM_IDS in .env.local overrides default. One container per page. */
+const defaultGtmIds = ["GTM-T7HF5RG"] as const;
 
 export const gtmIds: readonly string[] = (() => {
   const fromEnv = process.env.NEXT_PUBLIC_GTM_IDS?.split(",")
