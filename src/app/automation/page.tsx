@@ -7,9 +7,9 @@ import { keywordsFor } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Smart Home Automation in Pakistan, Coming Soon",
+  title: "Smart Home Automation in Pakistan | Glow Home",
   description:
-    "Glow Home smart home automation is coming soon: lighting scenes, smart switches, sensors, and quiet control for residences and commercial spaces across Pakistan.",
+    "Glow Home smart home automation in Pakistan: lighting scenes, smart switches, sensors, and quiet control for residences and commercial spaces. Consult in Karachi showrooms.",
   path: "/automation",
   keywords: [
     ...keywordsFor("Smart Lighting"),
@@ -22,7 +22,7 @@ export const metadata: Metadata = pageMetadata({
   image: "/media/about-intelligent-control.jpg",
 });
 
-const comingFeatures = [
+const features = [
   {
     title: "Lighting scenes",
     text: "Day, evening, and night atmospheres set once, then recalled with a tap or schedule.",
@@ -70,35 +70,26 @@ export default function AutomationPage() {
 
         <div className="container-site relative grid items-center gap-10 lg:grid-cols-[0.95fr_1.05fr] lg:gap-14 xl:gap-20">
           <div className="max-w-xl">
-            <div className="flex flex-wrap items-center gap-x-4 gap-y-3">
-              <p className="eyebrow !mb-0">Automation</p>
-              <span className="inline-flex items-center gap-2 rounded-full border border-brass/35 bg-brass/5 px-3.5 py-1.5 text-[0.62rem] uppercase tracking-[0.18em] text-brass-soft">
-                <span
-                  className="h-1.5 w-1.5 shrink-0 rounded-full bg-brass"
-                  aria-hidden
-                />
-                Coming soon
-              </span>
-            </div>
+            <p className="eyebrow">Automation</p>
 
             <h1 className="mt-7 display text-[clamp(2.4rem,5.5vw,4.25rem)]">
               Intelligent living,{" "}
-              <span className="text-brass-soft">quietly</span> arriving
+              <span className="text-brass-soft">effortless</span> control
             </h1>
             <p className="mt-6 text-base leading-relaxed text-ink-muted md:text-lg">
               Smart lighting for Karachi homes and smart home automation across
-              Pakistan is on the way  -  scene control, smart switches, sensors and
-              app-friendly lighting planned around how you live and work.
+              Pakistan - scene control, smart switches, sensors and
+              app-friendly lighting designed around how you live and work.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-dim md:text-base">
-              Lighting projects continue as usual. Share your space now for
-              consultation; we will connect you when smart lighting Pakistan
-              packages go live.
+              Pair automation with Glow Home fixtures, or start with a
+              consultation at our DHA Phase 8 or Clifton showrooms for projects
+              nationwide.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
               <Link href="/contact" className="btn">
-                Join the waitlist
+                Book a consultation
               </Link>
               <Link href="/products" className="btn btn-ghost">
                 Browse lighting
@@ -120,7 +111,7 @@ export default function AutomationPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-bg/85 via-bg/10 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
                   <p className="text-[0.65rem] uppercase tracking-[0.18em] text-brass-soft">
-                    Preview
+                    Smart control
                   </p>
                   <p className="mt-2 max-w-sm font-[family-name:var(--font-display)] text-xl tracking-tight text-ink md:text-2xl">
                     Control that stays invisible until you need it
@@ -136,19 +127,19 @@ export default function AutomationPage() {
       <section className="border-t border-line bg-bg-soft py-16 md:py-20">
         <div className="container-site">
           <div className="max-w-2xl">
-            <p className="eyebrow">What&apos;s coming</p>
+            <p className="eyebrow">Capabilities</p>
             <h2 className="mt-4 display text-[clamp(1.9rem,4vw,3rem)]">
               Automation shaped around light
             </h2>
             <p className="mt-4 text-sm leading-relaxed text-ink-muted md:text-base">
-              The page will open with systems that make Glow Home lighting
-              smarter, not louder, planned with the same design discipline as
-              our fixtures and showrooms.
+              Systems that make Glow Home lighting smarter, not louder -
+              planned with the same design discipline as our fixtures and
+              showrooms.
             </p>
           </div>
 
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-            {comingFeatures.map((feature, index) => (
+            {features.map((feature, index) => (
               <article
                 key={feature.title}
                 className="border border-line bg-bg p-6"
@@ -178,8 +169,8 @@ export default function AutomationPage() {
               </h2>
             </div>
             <p className="max-w-sm text-sm leading-relaxed text-ink-muted">
-              Until launch, explore our lighting collections and book a
-              consultation for current projects.
+              Explore lighting collections and book a consultation to plan
+              automation for your residence or commercial space.
             </p>
           </div>
 

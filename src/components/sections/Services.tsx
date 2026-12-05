@@ -88,7 +88,7 @@ export function Services() {
                     href="/automation"
                     className="mt-4 inline-flex items-center gap-2 text-[0.65rem] uppercase tracking-[0.18em] text-brass transition-colors hover:text-brass-soft"
                   >
-                    Coming soon
+                    Explore automation
                     <span aria-hidden>→</span>
                   </Link>
                 ) : null}
