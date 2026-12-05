@@ -8,6 +8,7 @@ import { Footer } from "@/components/layout/Footer";
 import { siteConfig } from "@/lib/site";
 import { siteKeywords } from "@/lib/keywords";
 import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import "lenis/dist/lenis.css";
 import "@/lib/fontawesome";
 import "./globals.css";
 
@@ -88,7 +89,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${lora.variable} ${montserrat.variable} h-full`}
+      className={`${lora.variable} ${montserrat.variable} min-h-full`}
     >
       <body className="min-h-full flex flex-col bg-bg text-ink antialiased">
         <SiteAnalytics />

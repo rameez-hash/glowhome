@@ -23,6 +23,7 @@ export function SmoothScroll() {
     history.scrollRestoration = "manual";
 
     const lenis = new Lenis({
+      content: document.body,
       lerp: 0.09,
       smoothWheel: true,
       wheelMultiplier: 1,
