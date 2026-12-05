@@ -39,9 +39,9 @@ export default function ReviewsPage() {
         reviews={globalReviews}
         eyebrow="Glow Home"
         title="Showroom & project feedback"
-        description="Global reviews from customers who visited our lights shop in Karachi or worked with us nationwide."
+        description="Reviews from customers who visited our Karachi showrooms or worked with us nationwide."
         showLink={false}
-        dualRow
+        layout="grid"
       />
 
       {productCategories.map((category) => {
@@ -55,7 +55,7 @@ export default function ReviewsPage() {
             title={category.title}
             description={`Feedback from clients who chose ${category.title.toLowerCase()} with Glow Home.`}
             showLink={false}
-            dualRow={reviews.length >= 4}
+            layout="grid"
             className="!pt-8 !pb-10 border-t border-line"
           />
         );
