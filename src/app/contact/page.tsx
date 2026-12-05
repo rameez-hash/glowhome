@@ -6,15 +6,18 @@ import { keywordsFor } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact | Lights Shop Karachi Showrooms DHA & Clifton | Glow Home",
+  title: "Contact Glow Home, Lighting Showrooms in DHA & Clifton Karachi",
   description:
     "Visit Glow Home — lights shop Karachi in DHA Phase 8 and Clifton, or contact our lighting shop Pakistan team. Call +92 321 8208116 for chandeliers, LED lights and projects.",
   path: "/contact",
   keywords: [
-    ...keywordsFor("Lighting by City", "Lighting in Pakistan"),
-    "Lighting Showroom Pakistan",
-    "Lights Shop Karachi",
-    "Lighting Shop Pakistan",
+    ...keywordsFor(
+      "Lighting by City",
+      "Lighting in Pakistan",
+      "DHA & Clifton Local",
+      "Outdoor Lighting",
+      "Buying Intent",
+    ),
   ],
 });
 

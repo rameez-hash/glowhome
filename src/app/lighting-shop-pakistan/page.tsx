@@ -34,7 +34,13 @@ export const metadata: Metadata = pageMetadata({
   path: "/lighting-shop-pakistan",
   keywords: [
     ...shopIntentKeywords,
-    ...keywordsFor("Lighting in Pakistan", "Lighting by City"),
+    ...keywordsFor(
+      "Lighting in Pakistan",
+      "Lighting by City",
+      "Buying Intent",
+      "LED & Technical Lighting",
+      "Commercial & Office Lighting",
+    ),
   ],
   image: "/media/glow-home-showroom-exterior-transparent.png",
 });
@@ -44,14 +50,14 @@ export default function LightingShopPakistanPage() {
     <>
       <PageHero
         eyebrow="Pakistan"
-        title="Lighting shop Pakistan for modern homes and spaces"
+        title="Lighting for homes and projects nationwide"
         description="Searching for a lights shop Pakistan or lighting shop Pakistan? Glow Home is a premium lighting store serving Karachi showrooms and projects across the country."
       />
 
       <section className="section bg-bg">
         <div className="container-site max-w-3xl">
           <h2 className="display text-[clamp(1.75rem,3.5vw,2.5rem)]">
-            Lights shop Pakistan — from Karachi to nationwide projects
+            From Karachi showrooms to nationwide projects
           </h2>
           <p className="mt-5 text-base leading-relaxed text-ink-muted">
             Glow Home operates as a lighting shop Pakistan homeowners, designers

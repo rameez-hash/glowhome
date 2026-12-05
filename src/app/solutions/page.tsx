@@ -11,7 +11,12 @@ export const metadata: Metadata = pageMetadata({
   description:
     "Smart lights, home lighting, office lighting and commercial lighting solutions by Glow Home for luxury residences, workspaces, retail, restaurants and hotels across Pakistan.",
   path: "/solutions",
-  keywords: keywordsFor("Smart Lighting", "Lights by Room", "Commercial & Office Lighting"),
+  keywords: keywordsFor(
+    "Smart Lighting",
+    "Lights by Room",
+    "Commercial & Office Lighting",
+    "Architectural Lighting",
+  ),
 });
 
 export default function SolutionsPage() {

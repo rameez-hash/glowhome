@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { categorySeo, coreCategoryStructure, seoCities } from "@/lib/keywords";
 import type { BlogPost } from "@/lib/blog";
+import { getProductCategoryContent } from "@/lib/product-category-content";
 import {
   brands,
   faqs,
@@ -251,6 +252,10 @@ export function productListJsonLd() {
 }
 
 export function productCategoryFaqs(category: ProductCategory) {
+  const content = getProductCategoryContent(category.slug);
+  if (content?.faqs?.length) {
+    return [...content.faqs];
+  }
   const name = category.title.toLowerCase();
   return [
     {

@@ -13,10 +13,12 @@ export const metadata: Metadata = pageMetadata({
   keywords: [
     "FIAM Lighting",
     "MACY Lighting",
+    "Best lighting brands in Pakistan",
     "Commercial Lighting",
     "Decorative Lights",
     "LED Lighting",
     "Lighting Store Pakistan",
+    "Premium lighting Pakistan",
   ],
 });
 

@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { BlogGuides } from "@/components/blog/BlogGuides";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { keywordsFor } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -11,11 +12,10 @@ export const metadata: Metadata = pageMetadata({
     "Glow Home smart home automation is coming soon: lighting scenes, smart switches, sensors, and quiet control for residences and commercial spaces across Pakistan.",
   path: "/automation",
   keywords: [
+    ...keywordsFor("Smart Lighting"),
     "Smart Home Automation Pakistan",
-    "Smart Lighting Pakistan",
     "Smart Lighting Control",
     "Smart Switches",
-    "Home Automation Karachi",
     "Lighting Scenes",
     "Smart Sensors",
   ],
@@ -86,14 +86,14 @@ export default function AutomationPage() {
               <span className="text-brass-soft">quietly</span> arriving
             </h1>
             <p className="mt-6 text-base leading-relaxed text-ink-muted md:text-lg">
-              A dedicated smart home automation experience is on the way, scene
-              control, smart switches, sensors, and seamless integration planned
-              around how you live and work.
+              Smart lighting for Karachi homes and smart home automation across
+              Pakistan is on the way — scene control, smart switches, sensors and
+              app-friendly lighting planned around how you live and work.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-dim md:text-base">
-              Lighting projects continue as usual. Share your space now and we
-              will guide consultation, then connect you when automation packages
-              go live.
+              Lighting projects continue as usual. Share your space now for
+              consultation; we will connect you when smart lighting Pakistan
+              packages go live.
             </p>
 
             <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:flex-wrap">

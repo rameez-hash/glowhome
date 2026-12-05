@@ -6,6 +6,7 @@ import { PageHero } from "@/components/layout/PageHero";
 import { ProductGallery } from "@/components/products/ProductGallery";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { categorySeo } from "@/lib/keywords";
+import { getProductCategoryContent } from "@/lib/product-category-content";
 import {
   breadcrumbJsonLd,
   faqJsonLd,
@@ -54,6 +55,7 @@ export default async function ProductCategoryPage({ params }: PageProps) {
     .filter((item) => item.slug !== category.slug)
     .slice(0, 4);
   const seo = categorySeo[category.slug];
+  const content = getProductCategoryContent(category.slug);
   const categoryFaqs = productCategoryFaqs(category);
 
   return (
@@ -61,7 +63,7 @@ export default async function ProductCategoryPage({ params }: PageProps) {
       <PageHero
         eyebrow="Products"
         title={category.title}
-        description={category.summary}
+        description={content?.intro ?? seo?.description ?? category.summary}
       />
 
       <section className="border-b border-line bg-bg py-12 md:py-14">
@@ -113,10 +115,15 @@ export default async function ProductCategoryPage({ params }: PageProps) {
           <div>
             <p className="eyebrow">{category.title} in Pakistan</p>
             <h2 className="mt-4 display text-[clamp(1.7rem,3.6vw,2.6rem)]">
-              {seo?.title.split(" | ")[1] ?? category.title}
+              {category.title}
             </h2>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-ink-muted md:text-base">
               {seo?.description ?? category.summary}
+            </p>
+            <p className="mt-4 max-w-xl text-sm leading-relaxed text-ink-muted md:text-base">
+              {category.summary} Visit our lights shop Karachi showrooms in DHA
+              Phase 8 and Clifton, or ask about lighting shop Pakistan project
+              supply for Lahore, Islamabad and other cities.
             </p>
           </div>
 

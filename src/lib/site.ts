@@ -908,9 +908,29 @@ export const faqs = [
       "Glow Home is a lights shop and lighting store in Karachi with showrooms in DHA Phase 8 and Clifton, and a lighting shop for clients across Pakistan including Lahore and Islamabad. Visit for chandeliers, LED lights, track lights, decorative lighting and project consultation, or call +92 321 8208116.",
   },
   {
+    question: "Do you sell LED lights and LED strip lights in Karachi?",
+    answer:
+      "Yes. Glow Home is an LED lights shop Karachi clients visit for LED lighting, LED downlights, LED ceiling lights, LED strip lights, COB LED strips and LED profile lights. We also support LED lights Pakistan projects and buy LED lights online Pakistan inquiries via consultation from our DHA Phase 8 and Clifton showrooms.",
+  },
+  {
+    question: "Do you offer outdoor and garden lighting?",
+    answer:
+      "Yes. Outdoor lights Karachi and outdoor lighting Pakistan options include outdoor wall lights, garden lights, landscape lighting and waterproof outdoor lights. Discuss facade lighting and outdoor LED lights with our team at the Karachi lighting showrooms.",
+  },
+  {
+    question: "Do you provide commercial and architectural lighting in Karachi?",
+    answer:
+      "Yes. Commercial lighting Karachi and architectural lighting Karachi projects — offices, shops, hotels and restaurants — use our track lights, magnetic track lights, downlights and linear LED. We also deliver commercial lighting Pakistan and office LED lighting Pakistan nationwide.",
+  },
+  {
+    question: "Is Glow Home a lighting shop near me in DHA or Clifton?",
+    answer:
+      "If you search lighting shops near me or lights shop near me in Defence or Clifton, Glow Home has a lighting showroom DHA Karachi (Phase 8) and a lighting shop Clifton Karachi (Parsa Classic, Block 9). Open Google Maps from our contact page for directions.",
+  },
+  {
     question: "Which lighting brands does Glow Home carry?",
     answer:
-      "Glow Home works with FIAM for commercial lighting and MACY for decorative indoor lighting.",
+      "Glow Home works with FIAM for commercial lighting and MACY for decorative indoor lighting — among the best lighting brands in Pakistan for showroom and project clients.",
   },
   {
     question: "Does Glow Home provide commercial and office lighting?",

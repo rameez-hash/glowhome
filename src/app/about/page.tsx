@@ -12,10 +12,13 @@ export const metadata: Metadata = pageMetadata({
     "Glow Home by FIAM is a premium lighting showroom in Karachi, Pakistan for luxury, modern and decorative lights, chandeliers, LED lighting and smart living solutions.",
   path: "/about",
   keywords: [
-    "Lighting Showroom Pakistan",
-    "Lighting Store Karachi",
-    "Best Lighting Store Pakistan",
-    ...keywordsFor("Lighting"),
+    ...keywordsFor(
+      "Lighting",
+      "Lighting by City",
+      "Lighting in Pakistan",
+      "DHA & Clifton Local",
+    ),
+    "Best lighting brands in Pakistan",
   ],
   image: "/media/glow-home-showroom-exterior-transparent.png",
 });

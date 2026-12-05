@@ -34,7 +34,12 @@ export const metadata: Metadata = pageMetadata({
   path: "/lighting-shop-karachi",
   keywords: [
     ...shopIntentKeywords,
-    ...keywordsFor("Lighting by City", "Lighting in Pakistan"),
+    ...keywordsFor(
+      "Lighting by City",
+      "Lighting in Pakistan",
+      "DHA & Clifton Local",
+      "Buying Intent",
+    ),
   ],
   image: "/media/glow-home-showroom-exterior-transparent.png",
 });
@@ -44,14 +49,14 @@ export default function LightingShopKarachiPage() {
     <>
       <PageHero
         eyebrow="Karachi showrooms"
-        title="Lights shop in Karachi for homes and projects"
+        title="Visit Glow Home in DHA & Clifton"
         description="Looking for a lights shop or lighting shop in Karachi? Glow Home is a premium lighting store in DHA Phase 8 and Clifton for chandeliers, LED lights, track lighting and décor."
       />
 
       <section className="section bg-bg">
         <div className="container-site max-w-3xl">
           <h2 className="display text-[clamp(1.75rem,3.5vw,2.5rem)]">
-            Lighting store Karachi — DHA Phase 8 &amp; Clifton
+            DHA Phase 8 &amp; Clifton showrooms
           </h2>
           <p className="mt-5 text-base leading-relaxed text-ink-muted">
             Glow Home is a branded outlet of FIAM Lighting Pakistan and a trusted
@@ -68,7 +73,7 @@ export default function LightingShopKarachiPage() {
           </p>
 
           <h2 className="mt-12 display text-[clamp(1.75rem,3.5vw,2.5rem)]">
-            Why choose Glow Home as your Karachi lighting shop
+            Why visit Glow Home
           </h2>
           <ul className="mt-5 space-y-3 text-base leading-relaxed text-ink-muted">
             <li>
