@@ -19,6 +19,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: "/process" },
     { href: "/automation" },
     { href: "/blog" },
+    { href: "/lighting-shop-karachi" },
+    { href: "/lighting-shop-pakistan" },
   ];
 
   // Image SEO without repeating the full gallery on every product URL (CDN + crawl budget).
@@ -42,7 +44,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
       url: url(link.href),
       lastModified,
       changeFrequency: "monthly" as const,
-      priority: link.href === "/products" || link.href === "/contact" ? 0.9 : 0.8,
+      priority:
+        link.href === "/products" ||
+        link.href === "/contact" ||
+        link.href === "/lighting-shop-karachi" ||
+        link.href === "/lighting-shop-pakistan"
+          ? 0.9
+          : 0.8,
       ...(link.href === "/products" ? { images: productsIndexImages } : {}),
     })),
     ...blogPosts.map((post) => ({

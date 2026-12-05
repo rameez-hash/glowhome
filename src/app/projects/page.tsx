@@ -1,13 +1,21 @@
 import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
 import { Projects } from "@/components/sections/Projects";
+import { keywordsFor } from "@/lib/keywords";
+import { pageMetadata } from "@/lib/seo";
 
-export const metadata: Metadata = {
-  title: "Projects",
+export const metadata: Metadata = pageMetadata({
+  title: "Lighting Projects in Pakistan | Glow Home",
   description:
-    "See Glow Home projects across luxury residences, decorative interiors, architectural lighting, smart homes, and commercial spaces.",
-  alternates: { canonical: "/projects" },
-};
+    "Explore Glow Home lighting projects: luxury residences, decorative interiors, architectural LED, track lighting, chandeliers, and commercial spaces across Pakistan.",
+  path: "/projects",
+  keywords: [
+    ...keywordsFor("Lighting in Pakistan", "Commercial & Office Lighting"),
+    "Architectural Lighting Pakistan",
+    "Hotel Lighting",
+    "Restaurant Lighting",
+  ],
+});
 
 export default function ProjectsPage() {
   return (

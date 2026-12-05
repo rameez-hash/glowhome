@@ -312,10 +312,13 @@ export const keywordGroups: readonly KeywordGroup[] = [
       "Outdoor Lights Pakistan",
       "Smart Lights Pakistan",
       "Lighting Store Pakistan",
+      "Lights Shop Pakistan",
+      "Lighting Shop Pakistan",
+      "Lights Store Pakistan",
       "Online Lighting Store Pakistan",
       "Best Lighting Store Pakistan",
+      "Best Lights Shop Pakistan",
       "Buy Lights Online Pakistan",
-      "Lighting Shop Pakistan",
       "Lighting Showroom Pakistan",
       "LED Lights Price in Pakistan",
       "Chandelier Price in Pakistan",
@@ -323,14 +326,26 @@ export const keywordGroups: readonly KeywordGroup[] = [
   },
   {
     title: "Lighting by City",
-    href: "/contact",
+    href: "/lighting-shop-karachi",
     keywords: [
       "Lights Karachi",
+      "Lights Shop Karachi",
+      "Lighting Shop Karachi",
       "Lighting Store Karachi",
+      "Lights Store Karachi",
+      "Best Lights Shop Karachi",
+      "Best Lighting Store Karachi",
+      "Chandelier Shop Karachi",
+      "LED Lights Shop Karachi",
+      "Lighting Showroom Karachi",
+      "Lights Shop DHA Karachi",
+      "Lighting Store Clifton Karachi",
       "Lights Lahore",
       "Lighting Store Lahore",
+      "Lighting Shop Lahore",
       "Lights Islamabad",
       "Lighting Store Islamabad",
+      "Lighting Shop Islamabad",
       "Lights Rawalpindi",
       "Lights Faisalabad",
       "Lights Multan",
@@ -342,6 +357,18 @@ export const keywordGroups: readonly KeywordGroup[] = [
     ],
   },
 ];
+
+/** Exact phrases for “lights shop Karachi / Pakistan” style queries */
+export const shopIntentKeywords = [
+  "Lights Shop Karachi",
+  "Lighting Shop Karachi",
+  "Lights Shop Pakistan",
+  "Lighting Shop Pakistan",
+  "Lighting Store Karachi",
+  "Lighting Store Pakistan",
+  "Best Lights Shop Karachi",
+  "Best Lighting Shop Pakistan",
+] as const;
 
 export const seoCities = [
   "Karachi",
@@ -523,6 +550,9 @@ export const categorySeo: Record<string, CategorySeo> = {
       "Lobby Chandeliers",
       "Chandeliers Pakistan",
       "Chandelier Price in Pakistan",
+      "Jhumar",
+      "Crystal Jhumar",
+      "Jhumar Price in Pakistan",
     ],
   },
   downlights: {

@@ -6,13 +6,14 @@ import { keywordsFor } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Contact Glow Home, Lighting Showrooms in DHA & Clifton Karachi",
+  title: "Contact | Lights Shop Karachi Showrooms DHA & Clifton | Glow Home",
   description:
-    "Visit Glow Home in DHA Phase 8 or Shop No.3/4 Parsa Classic, Block 9 Clifton, Karachi. Call +92 321 8208116 for chandeliers, LED lights, outdoor lights and smart lighting across Pakistan.",
+    "Visit Glow Home — lights shop Karachi in DHA Phase 8 and Clifton, or contact our lighting shop Pakistan team. Call +92 321 8208116 for chandeliers, LED lights and projects.",
   path: "/contact",
   keywords: [
-    ...keywordsFor("Lighting by City"),
+    ...keywordsFor("Lighting by City", "Lighting in Pakistan"),
     "Lighting Showroom Pakistan",
+    "Lights Shop Karachi",
     "Lighting Shop Pakistan",
   ],
 });

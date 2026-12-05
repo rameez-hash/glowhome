@@ -903,6 +903,11 @@ export const faqs = [
       "Glow Home has showrooms at No 92-C, Lane 1, Zulfiqar & Al Murtaza Commercial Area, DHA Phase 8, Karachi, and Shop No.3/4 Parsa Classic, Block 9 Clifton, Karachi. Call +92 321 8208116. The team also supports lighting projects across Pakistan, including Lahore and Islamabad.",
   },
   {
+    question: "Looking for a lights shop in Karachi or a lighting shop in Pakistan?",
+    answer:
+      "Glow Home is a lights shop and lighting store in Karachi with showrooms in DHA Phase 8 and Clifton, and a lighting shop for clients across Pakistan including Lahore and Islamabad. Visit for chandeliers, LED lights, track lights, decorative lighting and project consultation, or call +92 321 8208116.",
+  },
+  {
     question: "Which lighting brands does Glow Home carry?",
     answer:
       "Glow Home works with FIAM for commercial lighting and MACY for decorative indoor lighting.",

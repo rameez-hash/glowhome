@@ -19,11 +19,19 @@ import { faqJsonLd, productListJsonLd, serviceJsonLd } from "@/lib/seo";
 export const metadata: Metadata = {
   title: {
     absolute:
-      "Glow Home | Lighting Store in Pakistan, Chandeliers, LED & Smart Lights",
+      "Glow Home | Lights Shop Karachi & Lighting Shop Pakistan | Chandeliers & LED",
   },
   description:
-    "Premium lighting store in Karachi for chandeliers, LED lights, track lights, LED strips and smart lighting. Showrooms in DHA Phase 8 and Clifton.",
+    "Glow Home is a lights shop in Karachi and lighting shop in Pakistan for chandeliers, LED lights, track lights and smart lighting. Showrooms in DHA Phase 8 and Clifton.",
   alternates: { canonical: "/" },
+  keywords: [
+    "Lights Shop Karachi",
+    "Lighting Shop Karachi",
+    "Lights Shop Pakistan",
+    "Lighting Shop Pakistan",
+    "Lighting Store Karachi",
+    "Lighting Store Pakistan",
+  ],
 };
 
 export default function HomePage() {

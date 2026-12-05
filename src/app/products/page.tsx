@@ -7,13 +7,15 @@ import { coreCategoryStructure } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata, productListJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
-  title: "Lights & Lighting Products in Pakistan",
+  title: "Lights Shop Products Pakistan | Chandeliers, LED & More | Glow Home",
   description:
-    "Shop chandeliers, pendant lights, ceiling lights, wall lights, downlights, spotlights, track lights, LED strips, floor lamps, table lamps and decorative lighting at Glow Home Pakistan.",
+    "Shop from Glow Home — a lighting shop Pakistan and lights shop Karachi for chandeliers, pendant lights, LED ceiling lights, track lights, strips, lamps and décor.",
   path: "/products",
   keywords: [
     ...coreCategoryStructure,
     "Lighting Fixtures",
+    "Lights Shop Pakistan",
+    "Lighting Shop Karachi",
     "Buy Lights Online Pakistan",
     "Online Lighting Store Pakistan",
     "LED Lights Price in Pakistan",

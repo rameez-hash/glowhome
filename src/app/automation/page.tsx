@@ -12,6 +12,7 @@ export const metadata: Metadata = pageMetadata({
   path: "/automation",
   keywords: [
     "Smart Home Automation Pakistan",
+    "Smart Lighting Pakistan",
     "Smart Lighting Control",
     "Smart Switches",
     "Home Automation Karachi",

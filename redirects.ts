@@ -83,6 +83,10 @@ export function legacyRedirects(): Redirect[] {
     { source: "/products/solar", destination: "/products/decor", permanent: true },
     { source: "/product-category/:slug", destination: "/products/:slug", permanent: true },
     { source: "/product/:path*", destination: "/products", permanent: true },
+    { source: "/lights-shop-karachi", destination: "/lighting-shop-karachi", permanent: true },
+    { source: "/lighting-store-karachi", destination: "/lighting-shop-karachi", permanent: true },
+    { source: "/lights-shop-pakistan", destination: "/lighting-shop-pakistan", permanent: true },
+    { source: "/lighting-store-pakistan", destination: "/lighting-shop-pakistan", permanent: true },
   );
 
   return redirects;
