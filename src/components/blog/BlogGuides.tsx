@@ -20,10 +20,9 @@ export function BlogGuides({
   className = "",
   limit = 4,
 }: BlogGuidesProps) {
-  // blogPosts is oldest → newest; reverse for latest first.
   const allPosts = [...blogPosts]
     .filter((post) => post.slug !== excludeSlug)
-    .reverse();
+    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
   const posts = allPosts.slice(0, limit);
   const hasMore = allPosts.length > posts.length;
 

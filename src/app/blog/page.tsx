@@ -20,7 +20,9 @@ export const metadata: Metadata = pageMetadata({
 });
 
 export default function BlogIndexPage() {
-  const posts = [...blogPosts].reverse();
+  const posts = [...blogPosts].sort((a, b) =>
+    b.publishedAt.localeCompare(a.publishedAt),
+  );
 
   return (
     <>

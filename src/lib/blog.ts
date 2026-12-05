@@ -198,9 +198,9 @@ export const blogPosts = [
     publishedAt: "2026-11-03",
     updatedAt: "2026-11-03",
     readingMinutes: 7,
-    image: "/media/products/ceiling-lights-living-recessed.jpg",
+    image: "/media/blog-best-led-lights-for-homes.jpg",
     imageAlt:
-      "Living room with recessed LED ceiling lights in a modern Pakistani home",
+      "Warm LED ceiling lights and cove glow in a modern home living room at night",
     cta: {
       title: "Choose LED lights for your home",
       text: "Visit Glow Home in DHA Phase 8 or Clifton, or tell us about your rooms and we will shortlist fixtures.",
@@ -227,9 +227,9 @@ export const blogPosts = [
     publishedAt: "2026-11-06",
     updatedAt: "2026-11-06",
     readingMinutes: 8,
-    image: "/media/about-residential-living.jpg",
+    image: "/media/blog-how-to-choose-home-lighting.jpg",
     imageAlt:
-      "Residential living room planned with layered ceiling, wall and accent lighting",
+      "Open-plan home at night with ceiling lights, a floor lamp and wall sconces together",
     cta: {
       title: "Need a lighting plan?",
       text: "Share your floor plan with Glow Home and we will help you choose fixtures room by room.",
@@ -256,8 +256,9 @@ export const blogPosts = [
     publishedAt: "2026-11-10",
     updatedAt: "2026-11-10",
     readingMinutes: 7,
-    image: "/media/products/floor-lamps-brass-arc-living.jpg",
-    imageAlt: "Brass arc floor lamp lighting a living room seating corner",
+    image: "/media/blog-best-living-room-lights.jpg",
+    imageAlt:
+      "Living room with a chandelier, recessed lights, a floor lamp and wall sconces",
     cta: {
       title: "Light the living room properly",
       text: "Compare chandeliers, track lights, wall lights and lamps in the Glow Home showroom.",
@@ -284,8 +285,9 @@ export const blogPosts = [
     publishedAt: "2026-11-13",
     updatedAt: "2026-11-13",
     readingMinutes: 7,
-    image: "/media/products/ceiling-lights-bedroom-ambient.jpg",
-    imageAlt: "Soft ambient ceiling lighting in a calm bedroom",
+    image: "/media/blog-bedroom-lighting-ideas.jpg",
+    imageAlt:
+      "Bedroom with warm ceiling light, bedside lamps and a soft cove above the headboard",
     cta: {
       title: "Plan a calmer bedroom",
       text: "Browse bedside lamps, ceiling lights and wall lights, or ask Glow Home which combination fits your room.",
@@ -312,8 +314,9 @@ export const blogPosts = [
     publishedAt: "2026-11-17",
     updatedAt: "2026-11-17",
     readingMinutes: 7,
-    image: "/media/products/pendant-lights-kitchen-island.jpg",
-    imageAlt: "Pendant lights suspended over a modern kitchen island",
+    image: "/media/blog-modern-kitchen-lighting.jpg",
+    imageAlt:
+      "Modern kitchen with glass pendants over the island and an under-cabinet LED strip",
     cta: {
       title: "Light the kitchen island",
       text: "See pendant lights and linear lighting that work over counters and islands.",
@@ -337,11 +340,12 @@ export const blogPosts = [
       "Modern LED chandelier",
       "Chandelier shop Karachi",
     ],
-    publishedAt: "2026-11-20",
-    updatedAt: "2026-11-20",
+    publishedAt: "2026-12-05",
+    updatedAt: "2026-12-05",
     readingMinutes: 7,
-    image: "/media/products/chandeliers-foyer-statement.jpg",
-    imageAlt: "Statement chandelier in a tall residential foyer and living space",
+    image: "/media/blog-best-chandeliers-living-room.jpg",
+    imageAlt:
+      "Crystal chandelier centered over a formal living room seating area",
     cta: {
       title: "Find a living room chandelier",
       text: "See crystal and modern chandeliers at Glow Home and check the scale against your ceiling.",
@@ -368,8 +372,9 @@ export const blogPosts = [
     publishedAt: "2026-11-24",
     updatedAt: "2026-11-24",
     readingMinutes: 7,
-    image: "/media/products/ceiling-lights-flush-modern.jpg",
-    imageAlt: "Modern flush mount ceiling light on a clean interior ceiling",
+    image: "/media/blog-how-to-choose-ceiling-lights.jpg",
+    imageAlt:
+      "Flush mount ceiling light with recessed spots in a refined living room",
     cta: {
       title: "Compare ceiling lights",
       text: "Glow Home can match flush, semi-flush and recessed ceiling lights to your ceiling depth.",
@@ -393,11 +398,12 @@ export const blogPosts = [
       "Ceiling cove lighting",
       "Bedroom LED strip lights",
     ],
-    publishedAt: "2026-11-27",
-    updatedAt: "2026-11-27",
+    publishedAt: "2026-12-08",
+    updatedAt: "2026-12-08",
     readingMinutes: 7,
-    image: "/media/products/led-strips-living-linear-cove.jpg",
-    imageAlt: "Linear LED cove lighting washing a modern living room ceiling",
+    image: "/media/blog-led-strip-lighting-ideas.jpg",
+    imageAlt:
+      "Continuous warm LED cove and niche lighting in a luxury living room",
     cta: {
       title: "Plan strip lighting",
       text: "Ask Glow Home about COB strips, profiles and drivers for coves, wardrobes and stairs.",
@@ -424,8 +430,9 @@ export const blogPosts = [
     publishedAt: "2026-11-30",
     updatedAt: "2026-11-30",
     readingMinutes: 8,
-    image: "/media/products/track-lighting-living-modular.jpg",
-    imageAlt: "Modular magnetic track lighting across a modern living room",
+    image: "/media/blog-magnetic-track-lighting.jpg",
+    imageAlt:
+      "Slim black magnetic track lights aimed across a modern living room",
     cta: {
       title: "See magnetic track lighting",
       text: "Glow Home showrooms have magnetic tracks, spots and pendants you can plan on your ceiling layout.",
@@ -452,8 +459,9 @@ export const blogPosts = [
     publishedAt: "2026-12-01",
     updatedAt: "2026-12-01",
     readingMinutes: 7,
-    image: "/media/products/downlights-recessed-ceiling.jpg",
-    imageAlt: "Recessed ceiling downlights in an even residential lighting layout",
+    image: "/media/blog-cob-vs-smd-led.jpg",
+    imageAlt:
+      "Smooth continuous COB LED line beside a dotted SMD LED strip on a dark ceiling",
     cta: {
       title: "Not sure which LED to use?",
       text: "Bring your ceiling detail to Glow Home and we will show COB and SMD options side by side.",
