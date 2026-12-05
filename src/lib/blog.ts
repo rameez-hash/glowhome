@@ -398,8 +398,8 @@ export const blogPosts = [
       "Ceiling cove lighting",
       "Bedroom LED strip lights",
     ],
-    publishedAt: "2026-12-08",
-    updatedAt: "2026-12-08",
+    publishedAt: "2026-12-03",
+    updatedAt: "2026-12-03",
     readingMinutes: 7,
     image: "/media/blog-led-strip-lighting-ideas.jpg",
     imageAlt:
