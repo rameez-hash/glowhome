@@ -12,6 +12,8 @@ export function ReviewsMarquee({
 }: ReviewsMarqueeProps) {
   if (reviews.length === 0) return null;
 
+  // Duplicate once so translateX(-50%) lands on an identical frame.
+  // Use margin (not flex gap) so half-width equals exactly one set.
   const loop = [...reviews, ...reviews];
 
   return (
@@ -19,7 +21,7 @@ export function ReviewsMarquee({
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-10 bg-gradient-to-r from-bg to-transparent md:w-20" />
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-10 bg-gradient-to-l from-bg to-transparent md:w-20" />
       <div
-        className={`flex w-max gap-4 md:gap-5 ${
+        className={`flex w-max ${
           reverse ? "reviews-marquee-track-reverse" : "reviews-marquee-track"
         }`}
       >
@@ -27,7 +29,7 @@ export function ReviewsMarquee({
           <ReviewCard
             key={`${review.id}-${index}`}
             review={review}
-            className="w-[min(85vw,22rem)] shrink-0 md:w-[24rem]"
+            className="mr-4 w-[min(85vw,22rem)] shrink-0 md:mr-5 md:w-[24rem]"
           />
         ))}
       </div>

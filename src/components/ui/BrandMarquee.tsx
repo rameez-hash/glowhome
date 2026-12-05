@@ -6,11 +6,11 @@ export function BrandMarquee() {
     >
       <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-16 bg-gradient-to-r from-bg-elevated to-transparent md:w-24" />
       <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-16 bg-gradient-to-l from-bg-elevated to-transparent md:w-24" />
-      <div className="flex w-max items-center gap-8 animate-[clients-scroll_28s_linear_infinite] md:gap-10">
+      <div className="flex w-max items-center animate-[clients-scroll_28s_linear_infinite]">
         {[...Array(20), ...Array(20)].map((_, index) => (
           <div
             key={index}
-            className="flex h-4 shrink-0 items-center opacity-65 md:h-5"
+            className="mr-8 flex h-4 shrink-0 items-center opacity-65 md:mr-10 md:h-5"
           >
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
