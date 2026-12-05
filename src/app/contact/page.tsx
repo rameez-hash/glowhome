@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import { PageHero } from "@/components/layout/PageHero";
 import { Contact } from "@/components/sections/Contact";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -8,7 +8,7 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Contact Glow Home, Lighting Showrooms in DHA & Clifton Karachi",
   description:
-    "Visit Glow Home — lights shop Karachi in DHA Phase 8 and Clifton, or contact our lighting shop Pakistan team. Call +92 321 8208116 for chandeliers, LED lights and projects.",
+    "Visit Glow Home  -  lights shop Karachi in DHA Phase 8 and Clifton, or contact our lighting shop Pakistan team. Call +92 321 8208116 for chandeliers, LED lights and projects.",
   path: "/contact",
   keywords: [
     ...keywordsFor(

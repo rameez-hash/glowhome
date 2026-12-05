@@ -1,5 +1,5 @@
 /**
- * Visible SEO content (H1, intro, FAQs) — keywords woven in naturally per category.
+ * Visible SEO content (H1, intro, FAQs)  -  keywords woven in naturally per category.
  */
 
 export type CategoryFaq = { question: string; answer: string };
@@ -64,7 +64,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
   },
   "wall-lights": {
     intro:
-      "Shop wall lights in Karachi and Pakistan at Glow Home: decorative wall lights, LED wall lights, wall sconces, indoor wall lights and outdoor wall lights. Ideal for bedrooms, hallways and façades — DHA Phase 8, Clifton, or nationwide consultation.",
+      "Shop wall lights in Karachi and Pakistan at Glow Home: decorative wall lights, LED wall lights, wall sconces, indoor wall lights and outdoor wall lights. Ideal for bedrooms, hallways and façades  -  DHA Phase 8, Clifton, or nationwide consultation.",
     faqs: [
       {
         question: "Where is a wall light shop in Karachi?",
@@ -90,7 +90,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
   },
   "ceiling-spotlights": {
     intro:
-      "Ceiling spotlights Karachi and LED spotlights Pakistan for art, shelving and task zones. Glow Home offers adjustable spotlights, COB spots and spotlight track lighting Pakistan retail and home projects — see samples in DHA Phase 8 and Clifton.",
+      "Ceiling spotlights Karachi and LED spotlights Pakistan for art, shelving and task zones. Glow Home offers adjustable spotlights, COB spots and spotlight track lighting Pakistan retail and home projects  -  see samples in DHA Phase 8 and Clifton.",
     faqs: [
       {
         question: "Where can I buy spotlights in Karachi?",
@@ -116,7 +116,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Where can I buy floor lamps in Karachi?",
         answer:
-          "Glow Home showrooms in DHA Phase 8 and Clifton display floor lamps Karachi living rooms need — modern floor lamps Karachi lounges, arc and tripod styles, and luxury floor lamps for reading corners.",
+          "Glow Home showrooms in DHA Phase 8 and Clifton display floor lamps Karachi living rooms need  -  modern floor lamps Karachi lounges, arc and tripod styles, and luxury floor lamps for reading corners.",
       },
       {
         question: "Do you sell luxury and designer floor lamps in Pakistan?",
@@ -137,7 +137,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Where can I buy table lamps in Karachi?",
         answer:
-          "Glow Home offers table lamps Karachi bedrooms and consoles need — bedside lamps Karachi, decorative lamps Karachi, and modern styles for desks and study areas.",
+          "Glow Home offers table lamps Karachi bedrooms and consoles need  -  bedside lamps Karachi, decorative lamps Karachi, and modern styles for desks and study areas.",
       },
       {
         question: "Do you sell bedside and decorative table lamps in Pakistan?",
@@ -153,7 +153,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
   },
   chandeliers: {
     intro:
-      "Chandelier shop and showroom Karachi: crystal chandeliers, modern chandeliers, luxury chandeliers and LED chandeliers for living and dining rooms. Glow Home also serves chandeliers Pakistan projects from DHA Phase 8 and Clifton — including designer and dining room chandeliers.",
+      "Chandelier shop and showroom Karachi: crystal chandeliers, modern chandeliers, luxury chandeliers and LED chandeliers for living and dining rooms. Glow Home also serves chandeliers Pakistan projects from DHA Phase 8 and Clifton  -  including designer and dining room chandeliers.",
     faqs: [
       {
         question: "Where can I find a chandelier shop in Karachi?",
@@ -189,7 +189,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "What downlights do you offer in Pakistan?",
         answer:
-          "LED downlights Pakistan, recessed LED lights Pakistan, COB downlights Pakistan, anti glare downlights Pakistan, deep recessed downlights Pakistan and commercial downlights Pakistan — with guidance on spacing and glare control.",
+          "LED downlights Pakistan, recessed LED lights Pakistan, COB downlights Pakistan, anti glare downlights Pakistan, deep recessed downlights Pakistan and commercial downlights Pakistan  -  with guidance on spacing and glare control.",
       },
       {
         question: "How much do downlights cost in Pakistan?",
@@ -210,7 +210,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Where can I buy track lights in Karachi?",
         answer:
-          "Glow Home is a track light shop Karachi designers use — track lighting Karachi, magnetic lights Karachi and magnetic track lights Karachi for living rooms, kitchens and retail. Visit DHA Phase 8 or Clifton.",
+          "Glow Home is a track light shop Karachi designers use  -  track lighting Karachi, magnetic lights Karachi and magnetic track lights Karachi for living rooms, kitchens and retail. Visit DHA Phase 8 or Clifton.",
       },
       {
         question: "Do you sell magnetic track lighting in Pakistan?",
@@ -231,7 +231,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
   },
   "lamp-shades": {
     intro:
-      "Decorative lamp shades for table lamps and floor lamps at Glow Home Pakistan. Soften glare and refresh bedside or living room lamps — see options with our decorative lamps in Karachi showrooms.",
+      "Decorative lamp shades for table lamps and floor lamps at Glow Home Pakistan. Soften glare and refresh bedside or living room lamps  -  see options with our decorative lamps in Karachi showrooms.",
     faqs: [
       {
         question: "Where can I buy lamp shades in Karachi?",
@@ -252,7 +252,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Where can I buy LED strip lights in Karachi?",
         answer:
-          "Glow Home offers LED strip lights Karachi homes and villas use — LED strip light shop Karachi service for COB LED strip Karachi, RGB LED strip lights Karachi and LED profile lights Karachi in DHA Phase 8 and Clifton.",
+          "Glow Home offers LED strip lights Karachi homes and villas use  -  LED strip light shop Karachi service for COB LED strip Karachi, RGB LED strip lights Karachi and LED profile lights Karachi in DHA Phase 8 and Clifton.",
       },
       {
         question: "What LED strip options do you have in Pakistan?",
@@ -278,7 +278,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Where can I buy decorative lights in Karachi?",
         answer:
-          "Glow Home’s lighting showroom Karachi locations (DHA Phase 8 and Clifton) carry decorative lights DHA Karachi homes love — statement décor styled with ambient lighting.",
+          "Glow Home’s lighting showroom Karachi locations (DHA Phase 8 and Clifton) carry decorative lights DHA Karachi homes love  -  statement décor styled with ambient lighting.",
       },
       {
         question: "Can I buy decorative or modern lights online in Pakistan?",
@@ -288,7 +288,7 @@ export const productCategoryContent: Record<string, ProductCategoryContent> = {
       {
         question: "Is Glow Home a premium lighting store for décor?",
         answer:
-          "Glow Home is a premium lighting store Karachi and luxury lighting showroom Karachi clients visit for décor and lighting together — fancy lights, mirrors and accents that finish a room.",
+          "Glow Home is a premium lighting store Karachi and luxury lighting showroom Karachi clients visit for décor and lighting together  -  fancy lights, mirrors and accents that finish a room.",
       },
     ],
   },

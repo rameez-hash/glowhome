@@ -276,7 +276,7 @@ export function productGalleryImageAlt(
 ) {
   const file = src.split("/").pop()?.replace(/\.(jpe?g|webp|png)$/i, "") ?? "";
   const label = file.replace(/-/g, " ").trim();
-  return `${label || categoryTitle}, luxury lighting and home décor by Glow Home Pakistan — ${categoryTitle} gallery ${index + 1}`;
+  return `${label || categoryTitle}, luxury lighting and home décor by Glow Home Pakistan  -  ${categoryTitle} gallery ${index + 1}`;
 }
 
 export function productCategoryJsonLd(category: ProductCategory) {

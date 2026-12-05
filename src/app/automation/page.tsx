@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { BlogGuides } from "@/components/blog/BlogGuides";
@@ -87,7 +87,7 @@ export default function AutomationPage() {
             </h1>
             <p className="mt-6 text-base leading-relaxed text-ink-muted md:text-lg">
               Smart lighting for Karachi homes and smart home automation across
-              Pakistan is on the way — scene control, smart switches, sensors and
+              Pakistan is on the way  -  scene control, smart switches, sensors and
               app-friendly lighting planned around how you live and work.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-dim md:text-base">

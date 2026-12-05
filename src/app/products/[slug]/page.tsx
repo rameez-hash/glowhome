@@ -101,7 +101,7 @@ export default async function ProductCategoryPage({ params }: PageProps) {
             Gallery
           </p>
           <p className="mb-5 max-w-3xl text-sm leading-relaxed text-ink-muted">
-            Lifestyle gallery for {category.title} at Glow Home Pakistan —
+            Lifestyle gallery for {category.title} at Glow Home Pakistan -
             LED strips, magnetic track lighting, décor, pendants, lamps and
             wall lights from our Karachi showrooms, with consultation for
             projects nationwide.

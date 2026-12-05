@@ -747,7 +747,7 @@ export const categorySeo: Record<string, CategorySeo> = {
   "ceiling-spotlights": {
     title: "Ceiling Spotlights Karachi & Pakistan | COB & Adjustable Spots",
     description:
-      "Ceiling spotlights and LED spotlights in Karachi and Pakistan — adjustable COB spots, accent and recessed spotlight track lighting at Glow Home.",
+      "Ceiling spotlights and LED spotlights in Karachi and Pakistan  -  adjustable COB spots, accent and recessed spotlight track lighting at Glow Home.",
     keywords: [
       "Spot Lights",
       "Spotlights",

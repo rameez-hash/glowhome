@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -18,7 +18,7 @@ const shopFaqs = [
   {
     question: "Is Glow Home only a lights shop Karachi, or nationwide?",
     answer:
-      "Glow Home showrooms are in Karachi, and the team supplies lighting projects across Pakistan — including Lahore, Islamabad and beyond — for homes, offices, retail and hospitality.",
+      "Glow Home showrooms are in Karachi, and the team supplies lighting projects across Pakistan  -  including Lahore, Islamabad and beyond  -  for homes, offices, retail and hospitality.",
   },
   {
     question: "What should I look for in a lights shop Pakistan buyers trust?",
@@ -69,7 +69,7 @@ export default function LightingShopPakistanPage() {
           <p className="mt-4 text-base leading-relaxed text-ink-muted">
             Categories include chandeliers, pendant lights, ceiling lights, wall
             lights, LED downlights, spotlights, track and magnetic track lights,
-            LED strip lights, floor lamps, table lamps and décor — with FIAM for
+            LED strip lights, floor lamps, table lamps and décor  -  with FIAM for
             commercial lighting and MACY for decorative indoor lighting.
           </p>
 
@@ -82,7 +82,7 @@ export default function LightingShopPakistanPage() {
               call for remote consultation.
             </li>
             <li>
-              Share room type, ceiling height and style — we guide chandeliers,
+              Share room type, ceiling height and style  -  we guide chandeliers,
               LED layouts or track systems.
             </li>
             <li>

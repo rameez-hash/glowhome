@@ -477,7 +477,7 @@ export function getProductCategoryBySlug(slug: string) {
 export const productGalleryPageSize = 8;
 
 /**
- * Shared gallery used on every product page — all curated lifestyle shots
+ * Shared gallery used on every product page  -  all curated lifestyle shots
  * (LED strips, track, decor, and the latest product images).
  */
 export const sharedProductGalleryImages = [
@@ -920,7 +920,7 @@ export const faqs = [
   {
     question: "Do you provide commercial and architectural lighting in Karachi?",
     answer:
-      "Yes. Commercial lighting Karachi and architectural lighting Karachi projects — offices, shops, hotels and restaurants — use our track lights, magnetic track lights, downlights and linear LED. We also deliver commercial lighting Pakistan and office LED lighting Pakistan nationwide.",
+      "Yes. Commercial lighting Karachi and architectural lighting Karachi projects  -  offices, shops, hotels and restaurants  -  use our track lights, magnetic track lights, downlights and linear LED. We also deliver commercial lighting Pakistan and office LED lighting Pakistan nationwide.",
   },
   {
     question: "Is Glow Home a lighting shop near me in DHA or Clifton?",
@@ -930,7 +930,7 @@ export const faqs = [
   {
     question: "Which lighting brands does Glow Home carry?",
     answer:
-      "Glow Home works with FIAM for commercial lighting and MACY for decorative indoor lighting — among the best lighting brands in Pakistan for showroom and project clients.",
+      "Glow Home works with FIAM for commercial lighting and MACY for decorative indoor lighting  -  among the best lighting brands in Pakistan for showroom and project clients.",
   },
   {
     question: "Does Glow Home provide commercial and office lighting?",

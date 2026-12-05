@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+﻿import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -77,7 +77,7 @@ export default function LightingShopKarachiPage() {
           </h2>
           <ul className="mt-5 space-y-3 text-base leading-relaxed text-ink-muted">
             <li>
-              Two showrooms: DHA Phase 8 and Clifton — easy to visit for
+              Two showrooms: DHA Phase 8 and Clifton  -  easy to visit for
               samples and consultation.
             </li>
             <li>
