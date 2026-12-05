@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { href: "/process" },
     { href: "/automation" },
     { href: "/blog" },
+    { href: "/reviews" },
   ];
 
   // Image SEO without repeating the full gallery on every product URL (CDN + crawl budget).

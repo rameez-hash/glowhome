@@ -161,6 +161,44 @@ textarea {
   }
 }
 
+@keyframes reviews-scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes reviews-scroll-reverse {
+  from {
+    transform: translateX(-50%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.reviews-marquee-track {
+  animation: reviews-scroll 55s linear infinite;
+}
+
+.reviews-marquee-track-reverse {
+  animation: reviews-scroll-reverse 60s linear infinite;
+}
+
+.reviews-marquee-track:hover,
+.reviews-marquee-track-reverse:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reviews-marquee-track,
+  .reviews-marquee-track-reverse {
+    animation: none;
+  }
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

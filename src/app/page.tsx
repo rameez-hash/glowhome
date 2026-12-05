@@ -12,8 +12,10 @@ import { Clients } from "@/components/sections/Clients";
 import { FAQ } from "@/components/sections/FAQ";
 import { Contact } from "@/components/sections/Contact";
 import { BlogGuides } from "@/components/blog/BlogGuides";
+import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { BrandMarquee } from "@/components/ui/BrandMarquee";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { globalReviews } from "@/lib/reviews";
 import { faqJsonLd, productListJsonLd, serviceJsonLd } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -48,6 +50,12 @@ export default function HomePage() {
       <Decor />
       <Brands />
       <Clients />
+      <ReviewsSection
+        reviews={globalReviews}
+        title="What clients say"
+        description="Homeowners and project clients share their Glow Home lighting experience across Karachi and Pakistan."
+        dualRow
+      />
       <BlogGuides />
       <FAQ />
       <Contact showShowrooms={false} />

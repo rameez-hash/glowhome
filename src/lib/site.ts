@@ -73,6 +73,7 @@ export const navLinks = [
 export const productNavItems = [
   { href: "/products", label: "All products" },
   { href: "/automation", label: "Automation" },
+  { href: "/reviews", label: "Reviews" },
   { href: "/blog", label: "Lighting guides" },
 ] as const;
 

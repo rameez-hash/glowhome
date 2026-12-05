@@ -5,8 +5,10 @@ import { notFound } from "next/navigation";
 import { PageHero } from "@/components/layout/PageHero";
 import { ProductGallery } from "@/components/products/ProductGallery";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { ReviewsSection } from "@/components/reviews/ReviewsSection";
 import { categorySeo } from "@/lib/keywords";
 import { getProductCategoryContent } from "@/lib/product-category-content";
+import { getProductReviews } from "@/lib/reviews";
 import {
   breadcrumbJsonLd,
   faqJsonLd,
@@ -57,6 +59,7 @@ export default async function ProductCategoryPage({ params }: PageProps) {
   const seo = categorySeo[category.slug];
   const content = getProductCategoryContent(category.slug);
   const categoryFaqs = productCategoryFaqs(category);
+  const reviews = getProductReviews(category.slug);
 
   return (
     <>
@@ -150,6 +153,17 @@ export default async function ProductCategoryPage({ params }: PageProps) {
           </div>
         </div>
       </section>
+
+      {reviews.length > 0 ? (
+        <ReviewsSection
+          reviews={reviews}
+          eyebrow="Reviews"
+          title="Client feedback"
+          description={`What customers say about ${category.title.toLowerCase()} from Glow Home.`}
+          dualRow={reviews.length >= 4}
+          className="border-t border-line"
+        />
+      ) : null}
 
       <section className="section bg-bg-soft">
         <div className="container-site">

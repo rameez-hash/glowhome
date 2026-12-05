@@ -1,0 +1,432 @@
+export type Review = {
+  id: string;
+  name: string;
+  city: string;
+  rating: 5 | 4;
+  text: string;
+  productSlug?: string;
+};
+
+/** Homepage / global Glow Home reviews */
+export const globalReviews: readonly Review[] = [
+  {
+    id: "g1",
+    name: "Ahmed Khan",
+    city: "DHA Phase 8, Karachi",
+    rating: 5,
+    text: "Best lighting shop experience in Karachi. The team helped us pick fixtures for our villa and the showroom in DHA made everything easy to compare.",
+  },
+  {
+    id: "g2",
+    name: "Fatima Ali",
+    city: "Clifton, Karachi",
+    rating: 5,
+    text: "Glow Home is our go-to lighting store in Pakistan. Quality chandeliers and LED options, and the Clifton staff really understood our dining room.",
+  },
+  {
+    id: "g3",
+    name: "Bilal Hussain",
+    city: "Lahore",
+    rating: 5,
+    text: "We ordered for a Lahore project after visiting Karachi. Professional consultation and premium lighting that looks even better installed.",
+  },
+  {
+    id: "g4",
+    name: "Ayesha Malik",
+    city: "Islamabad",
+    rating: 5,
+    text: "Modern lighting Pakistan homes need - Glow Home guided us on track lights and strips. Smooth process from Karachi showroom to our Islamabad house.",
+  },
+  {
+    id: "g5",
+    name: "Usman Raza",
+    city: "Bahria Town, Karachi",
+    rating: 5,
+    text: "Honest advice, beautiful fixtures, and a proper lighting showroom feel. Highly recommend for anyone searching lights shop near Defence.",
+  },
+  {
+    id: "g6",
+    name: "Sara Ahmed",
+    city: "PECHS, Karachi",
+    rating: 5,
+    text: "From decorative lighting to LED ceiling lights, everything felt curated. Glow Home made our renovation lighting plan simple.",
+  },
+  {
+    id: "g7",
+    name: "Hamza Siddiqui",
+    city: "Gulshan, Karachi",
+    rating: 4,
+    text: "Great lighting company Pakistan customers can trust. We bought wall lights and pendants - finish quality is excellent.",
+  },
+  {
+    id: "g8",
+    name: "Zainab Noor",
+    city: "DHA Lahore",
+    rating: 5,
+    text: "Premium lighting store with nationwide support. Our designer loved the MACY decorative pieces and FIAM commercial options.",
+  },
+];
+
+const productReviews: Record<string, readonly Review[]> = {
+  "ceiling-lights": [
+    {
+      id: "cl1",
+      name: "Omar Farooq",
+      city: "North Nazimabad, Karachi",
+      rating: 5,
+      text: "Bought LED ceiling lights from Glow Home for our false ceiling. Soft ambient light in the bedrooms - exactly what we needed from a ceiling light shop in Karachi.",
+      productSlug: "ceiling-lights",
+    },
+    {
+      id: "cl2",
+      name: "Hira Shah",
+      city: "Clifton, Karachi",
+      rating: 5,
+      text: "Modern ceiling lights Pakistan projects deserve. Flush mount options looked clean and the team explained recessed vs surface mounted clearly.",
+      productSlug: "ceiling-lights",
+    },
+    {
+      id: "cl3",
+      name: "Faisal Mehmood",
+      city: "Islamabad",
+      rating: 5,
+      text: "Living room ceiling lights and bedroom ceiling lights - both ordered after a Karachi visit. Great coverage without glare.",
+      productSlug: "ceiling-lights",
+    },
+    {
+      id: "cl4",
+      name: "Rabia Tariq",
+      city: "DHA Phase 6, Karachi",
+      rating: 4,
+      text: "False ceiling lights Karachi homes often struggle with - Glow Home helped us pick LED panels that fit our depth and look premium.",
+      productSlug: "ceiling-lights",
+    },
+  ],
+  "pendant-lights": [
+    {
+      id: "pl1",
+      name: "Ali Haider",
+      city: "DHA Phase 8, Karachi",
+      rating: 5,
+      text: "Kitchen pendant lights over our island look stunning. Pendant light shop Karachi rarely has this range of glass and modern designs.",
+      productSlug: "pendant-lights",
+    },
+    {
+      id: "pl2",
+      name: "Maryam Iqbal",
+      city: "Bahria Town, Lahore",
+      rating: 5,
+      text: "Dining pendant lights Pakistan delivery was coordinated well. Designer pendant lights with warm LED output - love them every evening.",
+      productSlug: "pendant-lights",
+    },
+    {
+      id: "pl3",
+      name: "Sana Javed",
+      city: "Clifton, Karachi",
+      rating: 5,
+      text: "Hanging lights Karachi showroom visit sealed it. Luxury pendant lights that still feel practical for daily cooking and dining.",
+      productSlug: "pendant-lights",
+    },
+    {
+      id: "pl4",
+      name: "Hassan Bukhari",
+      city: "Gulberg, Lahore",
+      rating: 4,
+      text: "Kitchen island pendant lights Pakistan homes need scale advice - Glow Home got the height right. Highly recommend.",
+      productSlug: "pendant-lights",
+    },
+  ],
+  "wall-lights": [
+    {
+      id: "wl1",
+      name: "Nadia Qureshi",
+      city: "PECHS, Karachi",
+      rating: 5,
+      text: "Decorative wall lights for our hallway look elegant. Wall light shop Karachi with real outdoor wall lights options too.",
+      productSlug: "wall-lights",
+    },
+    {
+      id: "wl2",
+      name: "Imran Sheikh",
+      city: "DHA Phase 5, Karachi",
+      rating: 5,
+      text: "LED wall lights and outdoor wall lighting for the façade. Outdoor wall lamps Pakistan weather-ready finishes - solid quality.",
+      productSlug: "wall-lights",
+    },
+    {
+      id: "wl3",
+      name: "Amina Rizvi",
+      city: "Islamabad",
+      rating: 5,
+      text: "Bedroom wall lights and wall sconces Pakistan style. Soft bedside glow without bulky lamps on the nightstands.",
+      productSlug: "wall-lights",
+    },
+    {
+      id: "wl4",
+      name: "Tariq Nadeem",
+      city: "Clifton, Karachi",
+      rating: 4,
+      text: "Contemporary wall lights Pakistan interiors needed for our stairs. Team at Glow Home was patient and precise.",
+      productSlug: "wall-lights",
+    },
+  ],
+  "ceiling-spotlights": [
+    {
+      id: "sp1",
+      name: "Kamran Aziz",
+      city: "Saddar, Karachi",
+      rating: 5,
+      text: "Ceiling spotlights Karachi retail space - adjustable beams for our displays. LED spotlights Pakistan quality we can rely on.",
+      productSlug: "ceiling-spotlights",
+    },
+    {
+      id: "sp2",
+      name: "Lubna Akhtar",
+      city: "DHA, Karachi",
+      rating: 5,
+      text: "Spotlight Karachi art wall finally looks right. COB spots with clean ceiling lines - architectural and flexible.",
+      productSlug: "ceiling-spotlights",
+    },
+    {
+      id: "sp3",
+      name: "Danish Yousuf",
+      city: "Lahore",
+      rating: 4,
+      text: "Adjustable spotlights Pakistan project for our gallery. Glow Home understood beam angles better than local shops.",
+      productSlug: "ceiling-spotlights",
+    },
+  ],
+  "floor-lamps": [
+    {
+      id: "fl1",
+      name: "Mehwish Khan",
+      city: "Askari, Karachi",
+      rating: 5,
+      text: "Modern floor lamps Karachi lounges - we picked a brass arc lamp that transforms the corner. Luxury floor lamps feel.",
+      productSlug: "floor-lamps",
+    },
+    {
+      id: "fl2",
+      name: "Shahid Anwar",
+      city: "Faisalabad",
+      rating: 5,
+      text: "Floor lamps Pakistan delivery was careful. Living room floor lamps that look designer without being flashy.",
+      productSlug: "floor-lamps",
+    },
+    {
+      id: "fl3",
+      name: "Iqra Bano",
+      city: "Clifton, Karachi",
+      rating: 5,
+      text: "Contemporary floor lamps Pakistan homes love - Glow Home helped match finish with our sofa and rug.",
+      productSlug: "floor-lamps",
+    },
+  ],
+  "table-lamps": [
+    {
+      id: "tl1",
+      name: "Farah Siddique",
+      city: "DHA Phase 8, Karachi",
+      rating: 5,
+      text: "Bedside lamps Karachi bedrooms - warm, elegant, and not too bright. Decorative table lamps we get compliments on.",
+      productSlug: "table-lamps",
+    },
+    {
+      id: "tl2",
+      name: "Junaid Akram",
+      city: "Rawalpindi",
+      rating: 5,
+      text: "Table lamps Pakistan order for guest rooms. Modern table lamps and bedroom table lamps - consistent quality.",
+      productSlug: "table-lamps",
+    },
+    {
+      id: "tl3",
+      name: "Saima Rauf",
+      city: "Gulshan, Karachi",
+      rating: 4,
+      text: "Decorative lamps Karachi showroom had so many finishes. Bedside lamps Pakistan style that still feel premium.",
+      productSlug: "table-lamps",
+    },
+  ],
+  chandeliers: [
+    {
+      id: "ch1",
+      name: "Rehan Malik",
+      city: "DHA Phase 8, Karachi",
+      rating: 5,
+      text: "Chandelier shop Karachi done right. Crystal chandelier for our dining hall - luxury chandeliers with perfect scale advice.",
+      productSlug: "chandeliers",
+    },
+    {
+      id: "ch2",
+      name: "Nida Hassan",
+      city: "Bahria Town, Karachi",
+      rating: 5,
+      text: "Modern chandeliers Karachi villa foyer. LED chandeliers that sparkle without harsh light - Glow Home nailed it.",
+      productSlug: "chandeliers",
+    },
+    {
+      id: "ch3",
+      name: "Asad Qazi",
+      city: "Lahore",
+      rating: 5,
+      text: "Living room chandeliers Pakistan and dining room chandeliers - both from Glow Home. Designer chandeliers worth every visit to Karachi.",
+      productSlug: "chandeliers",
+    },
+    {
+      id: "ch4",
+      name: "Bushra Imtiaz",
+      city: "Clifton, Karachi",
+      rating: 5,
+      text: "Crystal chandeliers Pakistan quality you can see in the showroom. Chandeliers DHA Karachi neighbours keep asking where we bought it.",
+      productSlug: "chandeliers",
+    },
+  ],
+  downlights: [
+    {
+      id: "dl1",
+      name: "Waqas Ahmed",
+      city: "Scheme 33, Karachi",
+      rating: 5,
+      text: "LED downlights Karachi false ceiling project. Recessed lights with anti glare - even commercial downlights feel for our office wing.",
+      productSlug: "downlights",
+    },
+    {
+      id: "dl2",
+      name: "Kinza Fatima",
+      city: "Islamabad",
+      rating: 5,
+      text: "COB downlights Pakistan and recessed LED lights - clean modern recessed lighting. Price guidance was honest too.",
+      productSlug: "downlights",
+    },
+    {
+      id: "dl3",
+      name: "Saad Mirza",
+      city: "DHA, Karachi",
+      rating: 4,
+      text: "Downlights price in Pakistan can be confusing. Glow Home showed COB vs SMD clearly - LED downlights Pakistan done properly.",
+      productSlug: "downlights",
+    },
+  ],
+  "track-lighting": [
+    {
+      id: "tr1",
+      name: "Adeel Butt",
+      city: "Zamzama, Karachi",
+      rating: 5,
+      text: "Magnetic track lights Karachi for our open plan. Track light shop that actually understands magnetic lighting systems.",
+      productSlug: "track-lighting",
+    },
+    {
+      id: "tr2",
+      name: "Maham Gul",
+      city: "Johar Town, Lahore",
+      rating: 5,
+      text: "Track lighting Karachi visit, then magnetic track lighting Pakistan install in Lahore. LED track lights look gallery-grade.",
+      productSlug: "track-lighting",
+    },
+    {
+      id: "tr3",
+      name: "Rizwan Saeed",
+      city: "Saddar, Karachi",
+      rating: 5,
+      text: "Commercial track lighting for our boutique. Spotlight track lighting Pakistan retail finally looks intentional.",
+      productSlug: "track-lighting",
+    },
+    {
+      id: "tr4",
+      name: "Erum Naz",
+      city: "Clifton, Karachi",
+      rating: 4,
+      text: "Modern track lighting Pakistan homes - linear track lights above our kitchen. Flexible and beautiful.",
+      productSlug: "track-lighting",
+    },
+  ],
+  "lamp-shades": [
+    {
+      id: "ls1",
+      name: "Shazia Anjum",
+      city: "PECHS, Karachi",
+      rating: 5,
+      text: "Lamp shades refreshed our old table lamps overnight. Soft diffusion, modern fabric - Glow Home styling tip was perfect.",
+      productSlug: "lamp-shades",
+    },
+    {
+      id: "ls2",
+      name: "Noman Ashraf",
+      city: "Multan",
+      rating: 4,
+      text: "Decorative lamps needed new shades. Classic and modern options - easy upgrade without buying new bases.",
+      productSlug: "lamp-shades",
+    },
+  ],
+  "led-strips": [
+    {
+      id: "st1",
+      name: "Haris Naeem",
+      city: "DHA Phase 8, Karachi",
+      rating: 5,
+      text: "LED strip lights Karachi cove lighting done with aluminium profiles. COB LED strip looks seamless - best LED strip light shop feel.",
+      productSlug: "led-strips",
+    },
+    {
+      id: "st2",
+      name: "Areeba Latif",
+      city: "Bahria Town, Karachi",
+      rating: 5,
+      text: "RGB LED strip lights for the kids' room plus warm COB for the lounge. LED profile lighting Pakistan install was neat.",
+      productSlug: "led-strips",
+    },
+    {
+      id: "st3",
+      name: "Zubair Hashmi",
+      city: "Lahore",
+      rating: 5,
+      text: "LED strip lights price in Pakistan was explained upfront. Flexible LED strip and recessed LED profile - excellent linear LED lighting.",
+      productSlug: "led-strips",
+    },
+    {
+      id: "st4",
+      name: "Mahnoor Zaidi",
+      city: "Clifton, Karachi",
+      rating: 4,
+      text: "Smart LED strip lights Pakistan ready with drivers. LED lights DHA Karachi project - Glow Home delivered on finish quality.",
+      productSlug: "led-strips",
+    },
+  ],
+  decor: [
+    {
+      id: "dc1",
+      name: "Yasmeen Qadir",
+      city: "DHA Phase 8, Karachi",
+      rating: 5,
+      text: "Decorative lights DHA Karachi - mirrors and accents that sit beautifully with our ambient lighting. Premium lighting store vibe.",
+      productSlug: "decor",
+    },
+    {
+      id: "dc2",
+      name: "Arsalan Mir",
+      city: "Clifton, Karachi",
+      rating: 5,
+      text: "Fancy lights and décor pieces for the living room. Luxury lighting showroom Karachi experience from start to finish.",
+      productSlug: "decor",
+    },
+    {
+      id: "dc3",
+      name: "Hina Bashir",
+      city: "Islamabad",
+      rating: 4,
+      text: "Buy decorative lights online Pakistan inquiry turned into a curated set. Modern lights that feel intentional, not cluttered.",
+      productSlug: "decor",
+    },
+  ],
+};
+
+export function getProductReviews(slug: string): readonly Review[] {
+  return productReviews[slug] ?? [];
+}
+
+export function getAllReviews(): Review[] {
+  const product = Object.values(productReviews).flatMap((list) => [...list]);
+  return [...globalReviews, ...product];
+}

@@ -212,7 +212,9 @@ export function Header() {
                               }`}
                             >
                               <span>{item.label}</span>
-                              {"badge" in item && item.badge ? (
+                              {"badge" in item &&
+                              typeof item.badge === "string" &&
+                              item.badge ? (
                                 <span className="text-[0.55rem] tracking-[0.14em] text-brass">
                                   {item.badge}
                                 </span>
@@ -369,7 +371,9 @@ export function Header() {
                               }`}
                             >
                               <span>{item.label}</span>
-                              {"badge" in item && item.badge ? (
+                              {"badge" in item &&
+                              typeof item.badge === "string" &&
+                              item.badge ? (
                                 <span className="text-[0.6rem] uppercase tracking-[0.14em] text-brass">
                                   {item.badge}
                                 </span>

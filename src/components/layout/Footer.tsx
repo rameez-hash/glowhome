@@ -74,6 +74,12 @@ export function Footer() {
             >
               Blog
             </Link>
+            <Link
+              href="/reviews"
+              className="text-sm text-ink-muted transition-colors hover:text-ink"
+            >
+              Reviews
+            </Link>
           </div>
         </div>
 
