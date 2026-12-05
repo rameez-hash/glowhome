@@ -460,7 +460,7 @@ export const keywordGroups: readonly KeywordGroup[] = [
   },
   {
     title: "Lighting in Pakistan",
-    href: "/lighting-shop-pakistan",
+    href: "/contact",
     keywords: [
       "Lights in Pakistan",
       "Lighting in Pakistan",
@@ -496,7 +496,7 @@ export const keywordGroups: readonly KeywordGroup[] = [
   },
   {
     title: "Lighting by City",
-    href: "/lighting-shop-karachi",
+    href: "/contact",
     keywords: [
       "Lights Karachi",
       "Lighting Karachi",
@@ -605,7 +605,7 @@ export const keywordGroups: readonly KeywordGroup[] = [
   },
   {
     title: "DHA & Clifton Local",
-    href: "/lighting-shop-karachi",
+    href: "/contact",
     keywords: [
       "Lighting showroom DHA Karachi",
       "Lights shop DHA Phase 8",

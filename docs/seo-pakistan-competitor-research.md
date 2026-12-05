@@ -102,8 +102,8 @@ Captured via web search (Pakistan-oriented results). Rank order approximate.
 | Home lighting ideas | `/blog/how-to-choose-perfect-home-lighting` | Covered |
 | Smart lighting / automation | `/automation`, smart blogs | Title says “Coming Soon” — SERP smart queries weak |
 | Commercial / office / hotel | `/solutions`, `/services`, track/downlights | Solutions meta OK |
-| Lighting store Karachi / lights shop Karachi | `/lighting-shop-karachi`, `/contact`, home | Dedicated landing + FAQ |
-| Lights shop Pakistan / lighting shop Pakistan | `/lighting-shop-pakistan`, home, products | Dedicated landing |
+| Lighting store Karachi / lights shop Karachi | `/contact`, home, product FAQs | Contact + content (landings removed) |
+| Lights shop Pakistan / lighting shop Pakistan | `/contact`, home, products | Contact + content (landings removed) |
 | Lighting store Lahore / Islamabad | `/contact`, city keywords in `keywords.ts` | Weak dedicated landing (use Pakistan page + city keywords) |
 | FIAM / Macy brand | `/brands` | Reinforce internal links |
 | Projects / portfolio | `/projects` | **Was weak meta** — fixed in code |

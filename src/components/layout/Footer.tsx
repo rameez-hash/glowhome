@@ -74,18 +74,6 @@ export function Footer() {
             >
               Blog
             </Link>
-            <Link
-              href="/lighting-shop-karachi"
-              className="text-sm text-ink-muted transition-colors hover:text-ink"
-            >
-              Lights Shop Karachi
-            </Link>
-            <Link
-              href="/lighting-shop-pakistan"
-              className="text-sm text-ink-muted transition-colors hover:text-ink"
-            >
-              Lighting Shop Pakistan
-            </Link>
           </div>
         </div>
 
