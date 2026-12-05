@@ -39,12 +39,17 @@ export function SmoothScroll() {
     gsap.ticker.add(onTick);
     gsap.ticker.lagSmoothing(0);
 
-    const refresh = () => ScrollTrigger.refresh();
+    const refresh = () => {
+      lenis.resize();
+      ScrollTrigger.refresh();
+    };
     window.addEventListener("load", refresh);
+    window.addEventListener("resize", refresh);
     requestAnimationFrame(refresh);
 
     return () => {
       window.removeEventListener("load", refresh);
+      window.removeEventListener("resize", refresh);
       gsap.ticker.remove(onTick);
       lenis.destroy();
       lenisRef.current = null;
@@ -52,13 +57,40 @@ export function SmoothScroll() {
   }, []);
 
   useEffect(() => {
-    const lenis = lenisRef.current;
-    if (lenis) {
-      lenis.scrollTo(0, { immediate: true });
-    } else {
+    let cancelled = false;
+
+    const resetScroll = () => {
+      if (cancelled) return;
+
+      const lenis = lenisRef.current;
+      // Always clear native scroll first so a stale Lenis lock cannot stick.
       window.scrollTo(0, 0);
-    }
-    requestAnimationFrame(() => ScrollTrigger.refresh());
+      document.documentElement.scrollTop = 0;
+      document.body.scrollTop = 0;
+
+      if (lenis) {
+        lenis.start();
+        lenis.resize();
+        lenis.scrollTo(0, { immediate: true });
+      }
+
+      ScrollTrigger.refresh();
+    };
+
+    // Wait for the new route to paint before measuring height / resetting.
+    const frame = requestAnimationFrame(() => {
+      resetScroll();
+      // Second pass after late layout (images, fonts, sections).
+      requestAnimationFrame(resetScroll);
+    });
+
+    const timeout = window.setTimeout(resetScroll, 120);
+
+    return () => {
+      cancelled = true;
+      cancelAnimationFrame(frame);
+      window.clearTimeout(timeout);
+    };
   }, [pathname]);
 
   return null;
