@@ -3,7 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { PageHero } from "@/components/layout/PageHero";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { blogPosts } from "@/lib/blog";
+import { blogPosts, formatBlogDate } from "@/lib/blog";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata: Metadata = pageMetadata({
@@ -62,7 +62,9 @@ export default function BlogIndexPage() {
                   {post.excerpt}
                 </p>
                 <div className="mt-6 flex items-center justify-between gap-3 text-[0.65rem] uppercase tracking-[0.16em] text-ink-dim">
-                  <time dateTime={post.publishedAt}>{post.publishedAt}</time>
+                  <time dateTime={post.publishedAt}>
+                    {formatBlogDate(post.publishedAt)}
+                  </time>
                   <Link
                     href={`/blog/${post.slug}`}
                     className="text-brass transition-colors hover:text-brass-soft"
