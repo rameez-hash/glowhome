@@ -23,7 +23,7 @@ export const metadata: Metadata = pageMetadata({
     "Lighting Scenes",
     "Smart Sensors",
   ],
-  image: "/media/about-intelligent-control.jpg",
+  image: "/media/glow-home-automation-hero.jpg",
 });
 
 const features = [
@@ -105,14 +105,15 @@ export default function AutomationPage() {
             <div className="relative overflow-hidden border border-line bg-bg-elevated">
               <div className="relative aspect-[5/4] sm:aspect-[16/11]">
                 <Image
-                  src="/media/about-intelligent-control.jpg"
-                  alt="Smart lighting control panel for Glow Home automation"
+                  src="/media/glow-home-automation-hero.jpg"
+                  alt="Orvibo-style smart scene panel for Lights, Relax, Daylight and Shades in a luxury home"
                   fill
                   sizes="(max-width: 1024px) 90vw, 40vw"
-                  className="object-cover object-center"
+                  className="object-cover object-[62%_center]"
                   loading="eager"
+                  priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-bg/85 via-bg/10 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-bg/90 via-bg/15 to-transparent" />
                 <div className="absolute inset-x-0 bottom-0 p-5 md:p-6">
                   <p className="text-[0.65rem] uppercase tracking-[0.18em] text-brass-soft">
                     Smart control
