@@ -4,6 +4,7 @@ import { Intro } from "@/components/sections/Intro";
 import { Solutions } from "@/components/sections/Solutions";
 import { FeatureSpotlight } from "@/components/sections/FeatureSpotlight";
 import { Services } from "@/components/sections/Services";
+import { SmartLiving } from "@/components/sections/SmartLiving";
 import { Products } from "@/components/sections/Products";
 import { Decor } from "@/components/sections/Decor";
 import { Brands } from "@/components/sections/Brands";
@@ -46,6 +47,7 @@ export default function HomePage() {
       <FeatureSpotlight />
       <Solutions />
       <Services />
+      <SmartLiving />
       <Products />
       <Decor />
       <Brands />

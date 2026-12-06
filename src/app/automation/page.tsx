@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BlogGuides } from "@/components/blog/BlogGuides";
+import { SmartLiving } from "@/components/sections/SmartLiving";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { keywordsFor } from "@/lib/keywords";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
@@ -123,6 +124,8 @@ export default function AutomationPage() {
           </div>
         </div>
       </section>
+
+      <SmartLiving className="!pt-0 border-t border-line" />
 
       <section className="border-t border-line bg-bg-soft py-16 md:py-20">
         <div className="container-site">
