@@ -2,6 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { BlogGuides } from "@/components/blog/BlogGuides";
+import { OrviboAutomation } from "@/components/sections/OrviboAutomation";
 import { SmartLiving } from "@/components/sections/SmartLiving";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { keywordsFor } from "@/lib/keywords";
@@ -10,11 +11,13 @@ import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 export const metadata: Metadata = pageMetadata({
   title: "Smart Home Automation in Pakistan | Glow Home",
   description:
-    "Glow Home smart home automation in Pakistan: lighting scenes, smart switches, sensors, and quiet control for residences and commercial spaces. Consult in Karachi showrooms.",
+    "Glow Home brings Orvibo smart home technology to Pakistan: lighting scenes, smart switches, curtain control and app-ready living. Consult in DHA Phase 8 and Clifton, Karachi.",
   path: "/automation",
   keywords: [
     ...keywordsFor("Smart Lighting"),
     "Smart Home Automation Pakistan",
+    "Orvibo Pakistan",
+    "Orvibo smart home",
     "Smart Lighting Control",
     "Smart Switches",
     "Lighting Scenes",
@@ -78,9 +81,9 @@ export default function AutomationPage() {
               <span className="text-brass-soft">effortless</span> control
             </h1>
             <p className="mt-6 text-base leading-relaxed text-ink-muted md:text-lg">
-              Smart lighting for Karachi homes and smart home automation across
-              Pakistan - scene control, smart switches, sensors and
-              app-friendly lighting designed around how you live and work.
+              Glow Home pairs premium lighting with Orvibo smart home systems
+              for Karachi residences and projects across Pakistan - scenes,
+              switches, sensors and calm control from one tap.
             </p>
             <p className="mt-4 text-sm leading-relaxed text-ink-dim md:text-base">
               Pair automation with Glow Home fixtures, or start with a
@@ -125,7 +128,9 @@ export default function AutomationPage() {
         </div>
       </section>
 
-      <SmartLiving className="!pt-0 border-t border-line" />
+      <OrviboAutomation />
+
+      <SmartLiving className="border-t border-line" />
 
       <section className="border-t border-line bg-bg-soft py-16 md:py-20">
         <div className="container-site">
