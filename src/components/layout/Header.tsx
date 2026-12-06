@@ -94,7 +94,8 @@ export function Header() {
   const productsActive =
     pathname === "/products" ||
     pathname.startsWith("/products/") ||
-    pathname === "/automation";
+    pathname === "/brands" ||
+    pathname.startsWith("/brands/");
 
   return (
     <>

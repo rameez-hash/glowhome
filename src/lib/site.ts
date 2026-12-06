@@ -65,14 +65,14 @@ export const navLinks = [
   { href: "/about", label: "About" },
   { href: "/solutions", label: "Solutions" },
   { href: "/clients", label: "Client" },
-  { href: "/brands", label: "Brand" },
+  { href: "/automation", label: "Automation" },
   { href: "/products", label: "Products" },
   { href: "/contact", label: "Contact" },
 ] as const;
 
 export const productNavItems = [
   { href: "/products", label: "All products" },
-  { href: "/automation", label: "Automation" },
+  { href: "/brands", label: "Brand" },
   { href: "/reviews", label: "Reviews" },
   { href: "/blog", label: "Lighting guides" },
 ] as const;
